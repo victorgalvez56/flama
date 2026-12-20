@@ -1,0 +1,5 @@
+node_modules
+dist
+blender/*.blend*
+.DS_Store
+recordings/

@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark" />
+    <title>Flama</title>
+    <style>
+      html, body { margin: 0; height: 100%; background: #04050a; color: #d8d2c8; overflow: hidden;
+        font: 13px/1.2 ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; }
+      canvas { display: block; }
+      #status { position: fixed; inset: 0; display: grid; place-items: center; pointer-events: none;
+        white-space: pre-wrap; text-align: center; padding: 24px; }
+      #bar { position: fixed; left: 0; right: 0; bottom: 20px; display: flex; gap: 6px; justify-content: center; flex-wrap: wrap; }
+      #bar span { width: 14px; }
+      button { font: inherit; color: inherit; background: rgba(255, 255, 255, 0.06); border: 1px solid rgba(255, 255, 255, 0.14);
+        border-radius: 6px; padding: 7px 12px; cursor: pointer; }
+      button:hover { background: rgba(255, 255, 255, 0.12); }
+      button[aria-pressed="true"] { border-color: #ffb52e; color: #ffd9a0; }
+      button:focus-visible, a:focus-visible { outline: 2px solid #ffb52e; outline-offset: 2px; }
+      h1 { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); margin: 0; }
+      #repo { position: fixed; top: 12px; right: 12px; padding: 4px; line-height: 0; color: inherit; opacity: 0.7; }
+      #repo:hover { opacity: 1; }
+    </style>
+  </head>
+  <body>
+    <h1>Flama</h1>
+    <main></main>
+    <div id="status" role="status">Loading</div>
+    <a id="repo" href="https://github.com/victorgalvez56/flama" target="_blank" rel="noopener" aria-label="Source on GitHub">
+      <svg width="22" height="22" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
+    </a>
+    <div id="bar" role="group" aria-label="Moves and flame style" hidden></div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
